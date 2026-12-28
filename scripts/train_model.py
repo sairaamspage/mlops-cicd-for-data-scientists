@@ -2,6 +2,7 @@
 the container ships with a model to serve.
 
     uv run scripts/train_model.py
+    beebee bibi
 """
 
 from __future__ import annotations
